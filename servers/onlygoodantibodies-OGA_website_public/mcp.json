@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "onlygoodantibodies/OGA_website_public": {
+      "url": "https://oga-mcp.onrender.com/open/mcp"
+    }
+  }
+}
