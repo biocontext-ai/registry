@@ -1,0 +1,65 @@
+"@context": https://schema.org
+"@type": SoftwareApplication
+"@id": https://github.com/ebi-wp/ebisearch-mcp
+
+additionalType:
+  - https://schema.org/SoftwareSourceCode
+
+identifier: ebi-wp/ebisearch-mcp
+
+name: EBI Search MCP
+
+description: >
+  The EBI Search MCP server gives AI agents access to EMBL-EBI's biological
+  databases through EBI Search, over Streamable HTTP. It finds which of 187
+  databases (domains) have results for a search, with counts; searches chosen
+  domains for entries; reads whole entries by ID; and follows cross-references
+  between domains, e.g. from a protein to its structures and families. Entries
+  carry prefixed IDs (CURIEs) for 107 domains, with a link to each entry's own
+  database; answers say which data release was searched and how to cite it, are
+  kept small enough for AI apps to read, and errors carry stable codes.
+  Read-only, free to use, and tested with a 93-question benchmark.
+
+codeRepository: https://github.com/ebi-wp/ebisearch-mcp
+
+url: https://www.ebi.ac.uk/ebisearch/mcp
+
+softwareHelp:
+  "@type": CreativeWork
+  url: https://github.com/ebi-wp/ebisearch-mcp/blob/main/README.md
+  name: Documentation
+
+maintainer:
+  - "@type": Organization
+    name: EMBL-EBI EBI Search
+    identifier: ebi-wp
+    url: https://github.com/ebi-wp
+
+license: https://spdx.org/licenses/Apache-2.0.html
+
+applicationCategory: ReferenceApplication
+
+keywords:
+  - EMBL-EBI
+  - EBI Search
+  - Search
+  - Cross-references
+  - Proteins
+  - Genes
+  - Literature
+  - Bioinformatics
+
+featureList:
+  - ebi_ebisearch_get_matching_domains
+  - ebi_ebisearch_get_matching_entries
+  - ebi_ebisearch_get_entries_by_id
+  - ebi_ebisearch_get_cross_references
+  - ebi_ebisearch_get_instructions
+
+datePublished: "2026-12-03"
+
+operatingSystem:
+  - Cross-platform
+
+programmingLanguage:
+  - Python

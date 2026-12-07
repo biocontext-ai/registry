@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "ebi-wp/ebisearch-mcp": {
+      "url": "https://www.ebi.ac.uk/ebisearch/mcp"
+    }
+  }
+}
