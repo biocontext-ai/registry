@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "blindspot-bridge": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/sozialkaufhaus/blindspot-bridge",
+        "blindspot-mcp"
+      ]
+    }
+  }
+}
