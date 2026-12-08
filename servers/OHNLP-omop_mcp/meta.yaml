@@ -10,7 +10,7 @@ identifier: OHNLP/omop_mcp
 name: OMOP MCP Server
 
 description: >
-  Model Context Protocol (MCP) server for mapping clinical terminology to Observational Medical Outcomes Partnership (OMOP) concepts using Large Language Models (LLMs).
+  Model Context Protocol (MCP) server for mapping clinical terminology to Observational Medical Outcomes Partnership (OMOP) concepts using Large Language Models (LLMs). Vocabulary lookups use the commercial OMOPHub API and need an OMOPHub API key (free plan: 3,000 calls/month).
 
 codeRepository: https://github.com/OHNLP/omop_mcp
 
