@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "blindspot-bridge": {
+    "sozialkaufhaus/blindspot-bridge": {
       "command": "uvx",
       "args": [
         "--from",
