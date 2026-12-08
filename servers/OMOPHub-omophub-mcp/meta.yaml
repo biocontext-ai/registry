@@ -14,11 +14,12 @@ description: >
   11M+ concepts across 120+ vocabularies, including SNOMED CT, ICD-10, RxNorm and LOINC, from
   any AI agent. Supports cross-vocabulary mapping, concept hierarchy navigation and concept set
   building for OMOP CDM ETL, phenotype definitions and observational research. Runs locally via
-  npx or as a hosted remote server, and needs an OMOPHub API key (a free plan is available).
+  npx or as a hosted remote server. Both use the commercial OMOPHub API and need an API key
+  (free plan: 3,000 calls/month).
 
 codeRepository: https://github.com/OMOPHub/omophub-mcp
 
-url: https://mcp.omophub.com
+url: https://mcp.omophub.com/mcp
 
 softwareHelp:
   "@type": CreativeWork
@@ -57,7 +58,9 @@ programmingLanguage:
 
 featureList:
   - Concept search across OMOP standardized vocabularies
+  - Semantic search and similar-concept discovery
   - Concept lookup by ID or source code
   - Cross-vocabulary mapping (ICD-10, SNOMED CT, RxNorm, LOINC and more)
   - Concept hierarchy navigation (ancestors and descendants)
+  - FHIR-to-OMOP concept resolution
   - Concept set building for cohort and phenotype definitions
