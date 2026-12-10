@@ -18,8 +18,6 @@ description: >
 
 codeRepository: https://github.com/biocontext-ai/knowledgebase-mcp
 
-url: https://biocontext-kb.fastmcp.app/mcp
-
 softwareHelp:
   "@type": CreativeWork
   url: https://biocontext.ai

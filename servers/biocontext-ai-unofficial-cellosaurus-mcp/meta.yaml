@@ -11,8 +11,6 @@ description: >
 
 codeRepository: https://github.com/biocontext-ai/unofficial-cellosaurus-mcp
 
-url: https://unofficial-cellosaurus-mcp.fastmcp.app/mcp
-
 softwareHelp:
   "@type": CreativeWork
   url: https://unofficial-cellosaurus-mcp.readthedocs.io/latest/
