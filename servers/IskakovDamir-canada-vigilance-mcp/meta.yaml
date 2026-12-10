@@ -1,0 +1,53 @@
+"@context": https://schema.org
+"@type": SoftwareApplication
+"@id": https://github.com/IskakovDamir/canada-vigilance-mcp
+
+additionalType:
+  - https://schema.org/SoftwareSourceCode
+
+identifier: IskakovDamir/canada-vigilance-mcp
+
+name: Canada Vigilance MCP
+
+description: >
+  Gives AI agents Health Canada's Canada Vigilance Adverse Reaction Online Database: it builds a local database from Health Canada's extract and counts suspected adverse reaction reports by product, ingredient and reaction the way Health Canada's own search counts them, validated against that search. Every answer carries Health Canada's caveat that report counts do not measure incidence or risk.
+
+codeRepository: https://github.com/IskakovDamir/canada-vigilance-mcp
+
+softwareHelp:
+  "@type": CreativeWork
+  url: https://github.com/IskakovDamir/canada-vigilance-mcp#readme
+  name: Documentation
+
+maintainer:
+  - "@type": Person
+    name: Damir Iskakov
+    identifier: IskakovDamir
+    url: https://github.com/IskakovDamir
+
+license: https://spdx.org/licenses/MIT.html
+
+applicationCategory: HealthApplication
+
+datePublished: "2026-12-08"
+
+keywords:
+  - "pharmacovigilance"
+  - "adverse reactions"
+  - "drug safety"
+  - "Health Canada"
+  - "Canada Vigilance"
+
+operatingSystem:
+  - Cross-platform
+
+programmingLanguage:
+  - Python
+
+featureList:
+  - search_products
+  - summarize_reports
+  - top_reactions
+  - products_for_reaction
+  - get_report
+  - database_status
