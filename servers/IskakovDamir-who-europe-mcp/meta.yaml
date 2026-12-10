@@ -1,0 +1,59 @@
+"@context": https://schema.org
+"@type": SoftwareApplication
+"@id": https://github.com/IskakovDamir/who-europe-mcp
+
+additionalType:
+  - https://schema.org/SoftwareSourceCode
+
+identifier: IskakovDamir/who-europe-mcp
+
+name: WHO Europe MCP
+
+description: >
+  Gives AI agents two WHO mortality sources: the WHO/Europe data warehouse (European Health for All and European mortality database indicators for the 53 countries of the WHO European Region) and the raw files of the WHO Mortality Database, with deaths by cause, sex and age group for every cause list the database uses. Includes a years-of-life-lost calculator with the WHO Global Health Estimates standard loss function or the GBD reference life table, and attaches WHO's caveats to every answer.
+
+codeRepository: https://github.com/IskakovDamir/who-europe-mcp
+
+softwareHelp:
+  "@type": CreativeWork
+  url: https://github.com/IskakovDamir/who-europe-mcp#readme
+  name: Documentation
+
+maintainer:
+  - "@type": Person
+    name: Damir Iskakov
+    identifier: IskakovDamir
+    url: https://github.com/IskakovDamir
+
+license: https://spdx.org/licenses/MIT.html
+
+applicationCategory: HealthApplication
+
+datePublished: "2026-12-08"
+
+keywords:
+  - "WHO"
+  - "mortality"
+  - "public health"
+  - "years of life lost"
+  - "cause of death"
+  - "Europe"
+  - "Central Asia"
+  - "epidemiology"
+
+operatingSystem:
+  - Cross-platform
+
+programmingLanguage:
+  - Python
+
+featureList:
+  - list_datasets
+  - search_measures
+  - get_measure_metadata
+  - get_measure_data
+  - compare_countries
+  - list_countries
+  - get_deaths_by_age
+  - list_mortality_causes
+  - compute_years_of_life_lost
