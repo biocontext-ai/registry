@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "FlyBase/flybase-mcp": {
+      "url": "https://mcp.flybase.org/mcp"
+    }
+  }
+}
