@@ -1,0 +1,44 @@
+"@context": https://schema.org
+"@type": SoftwareApplication
+"@id": https://github.com/sozialkaufhaus/blindspot-bridge
+
+identifier: sozialkaufhaus/blindspot-bridge
+
+name: Blindspot-Bridge MCP Server
+
+description: >
+  Lightweight zero-download comparative genomics and regulatory annotation MCP server combining
+  2-bit k-mer/minimizer screening across vertebrates with live Ensembl, UCSC phyloP100way,
+  ENCODE cCRE / DNase / TF ChIP-seq, RepeatMasker, and ClinVar annotations (DOI: 10.5281/zenodo.24942190).
+
+codeRepository: https://github.com/sozialkaufhaus/blindspot-bridge
+
+softwareHelp:
+  "@type": CreativeWork
+  url: https://github.com/sozialkaufhaus/blindspot-bridge/blob/main/README.md
+  name: Documentation
+
+maintainer:
+  - "@type": Person
+    name: sozialkaufhaus
+    identifier: sozialkaufhaus
+    url: https://github.com/sozialkaufhaus
+
+license: https://spdx.org/licenses/MIT.html
+
+applicationCategory: HealthApplication
+
+keywords:
+  - Comparative Genomics
+  - ENCODE cCRE
+  - phyloP
+  - Ensembl
+  - UCSC
+
+datePublished: "2026-12-07"
+
+operatingSystem:
+  - Cross-platform
+
+programmingLanguage:
+  - Python
