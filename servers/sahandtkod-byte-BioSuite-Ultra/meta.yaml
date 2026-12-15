@@ -1,0 +1,67 @@
+"@context": https://schema.org
+"@type": SoftwareApplication
+"@id": https://github.com/sahandtkod-byte/BioSuite-Ultra
+
+additionalType:
+  - https://schema.org/SoftwareSourceCode
+
+identifier: sahandtkod-byte/BioSuite-Ultra
+
+name: BioSuite Ultra
+
+description: >
+  Local stdio MCP server for BioSuite Ultra, a pure-Python bioinformatics
+  platform. It exposes sequence-analysis tools (GC content, reverse complement,
+  DNA translation, sequence statistics) plus schema-described discovery and
+  invocation over a 341-capability bioinformatics catalog. Core analyses run
+  offline; external engines and network access are opt-in. The registry
+  configuration installs the optional API extra so the four job tools are
+  available.
+
+codeRepository: https://github.com/sahandtkod-byte/BioSuite-Ultra
+
+softwareHelp:
+  "@type": CreativeWork
+  name: Documentation
+  url: https://sahandtkod-byte.github.io/BioSuite-Ultra/
+
+maintainer:
+  - "@type": Person
+    name: Sahand Touri
+    identifier: sahandtkod-byte
+    url: https://github.com/sahandtkod-byte
+
+license: https://spdx.org/licenses/MIT.html
+
+applicationCategory: HealthApplication
+
+keywords:
+  - bioinformatics
+  - genomics
+  - sequence analysis
+  - transcriptomics
+  - MCP server
+  - agent tools
+  - Python
+
+datePublished: "2026-12-11"
+
+operatingSystem:
+  - Cross-platform
+
+programmingLanguage:
+  - Python
+
+featureList:
+  - GC content calculation
+  - Reverse complement
+  - DNA translation
+  - Sequence statistics
+  - Capability search
+  - Capability descriptor with JSON Schema
+  - Schema-validated capability invocation
+  - Gateway health
+  - Asynchronous job submission
+  - Asynchronous job status
+  - Asynchronous job result
+  - Asynchronous job cancellation
