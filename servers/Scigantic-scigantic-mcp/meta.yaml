@@ -1,0 +1,78 @@
+"@context": https://schema.org
+"@type": SoftwareApplication
+"@id": https://github.com/Scigantic/scigantic-mcp
+
+additionalType:
+  - https://schema.org/SoftwareSourceCode
+
+identifier: Scigantic/scigantic-mcp
+
+name: Scigantic Catalog MCP
+
+description: >
+  The Scigantic Catalog MCP server lets AI agents find public scientific
+  datasets and learn how they are laid out before downloading anything. Agents
+  search the Scigantic catalog of open data archives (genomics, single-cell,
+  cryo-EM and structural biology, neuroimaging, chemistry and more) by plain
+  language; read an archive's metadata, including its license, DOI, size and
+  storage location; read its schema card (file formats, columns, sample rows
+  or decoded file headers, and the dataset's own README or data dictionary);
+  list a sample of its files; get code to load it in their own environment;
+  read a pre-executed starter notebook; and look up an arXiv paper to find the
+  datasets behind it. The hosted endpoint uses Streamable HTTP, is read-only,
+  and needs no account or API key. A stdio package is on PyPI as
+  `scigantic-mcp`.
+
+codeRepository: https://github.com/Scigantic/scigantic-mcp
+
+url: https://api.scigantic.com/mcp/catalog
+
+softwareHelp:
+  "@type": CreativeWork
+  url: https://github.com/Scigantic/scigantic-mcp#readme
+  name: Documentation
+
+maintainer:
+  - "@type": Organization
+    name: Scigantic
+    identifier: Scigantic
+    url: https://github.com/Scigantic
+  - "@type": Person
+    name: aaronkanzer
+    identifier: aaronkanzer
+    url: https://github.com/aaronkanzer
+
+license: https://spdx.org/licenses/MIT-0.html
+
+applicationCategory: ReferenceApplication
+
+keywords:
+  - Datasets
+  - Open data
+  - Data discovery
+  - Schema cards
+  - Genomics
+  - Cryo-EM
+  - Neuroimaging
+  - Data loading
+  - Notebooks
+  - Literature
+
+featureList:
+  - search_archives
+  - get_archive
+  - get_schema_card
+  - get_data_access
+  - list_archive_files
+  - get_sample_notebook
+  - lookup_paper
+  - search
+  - fetch
+
+datePublished: "2026-12-20"
+
+operatingSystem:
+  - Cross-platform
+
+programmingLanguage:
+  - Python

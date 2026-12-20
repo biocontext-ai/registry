@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "Scigantic/scigantic-mcp": {
+      "url": "https://api.scigantic.com/mcp/catalog"
+    }
+  }
+}
