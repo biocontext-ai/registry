@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "IskakovDamir/nci60-mcp": {
+      "command": "uvx",
+      "args": ["nci60-mcp"]
+    }
+  }
+}
