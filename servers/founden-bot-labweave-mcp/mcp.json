@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "founden-bot/labweave-mcp": {
+      "command": "npx",
+      "args": ["-y", "github:founden-bot/labweave-mcp"]
+    }
+  }
+}
