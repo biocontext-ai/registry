@@ -1,0 +1,68 @@
+"@context": https://schema.org
+"@type": SoftwareApplication
+"@id": https://github.com/FlyBase/flybase-mcp
+
+additionalType:
+  - https://schema.org/SoftwareSourceCode
+
+identifier: FlyBase/flybase-mcp
+
+name: FlyBase MCP Server
+
+description: >
+  Official hosted Model Context Protocol (MCP) server for FlyBase, the
+  Drosophila melanogaster genetics and genomics knowledgebase. Exposes
+  read-only query tools plus asynchronous NCBI BLAST+ search covering genes,
+  alleles, Bloomington, Kyoto, VDRC, and NIG-Fly stocks, DIOPT and OrthoDB
+  orthologs, human disease models, ontologies, gene groups and pathways,
+  genetic and physical interactions, FlyAtlas 2 and modENCODE RNA-seq
+  profiles, genomic intervals, Release 5/6 coordinate conversion, and batch
+  downloads, with in-process hybrid semantic and lexical capability discovery
+  and no account or API key required.
+
+codeRepository: https://github.com/FlyBase/flybase-mcp
+
+url: https://mcp.flybase.org/mcp
+
+softwareHelp:
+  "@type": CreativeWork
+  url: https://wiki.flybase.org/wiki/FlyBase:MCP
+  name: FlyBase MCP Server Documentation
+
+maintainer:
+  - "@type": Organization
+    name: FlyBase
+    identifier: FlyBase
+    url: https://github.com/FlyBase
+
+license: https://spdx.org/licenses/MIT.html
+
+applicationCategory: ReferenceApplication
+
+keywords:
+  - Drosophila
+  - FlyBase
+  - genetics
+  - genomics
+  - bioinformatics
+  - ontologies
+  - RNA-seq
+  - orthologs
+  - BLAST
+  - model-organism
+
+featureList:
+  - Gene, allele, stock, and reference reports
+  - Jump-to-Gene identifier and symbol resolution
+  - DIOPT orthologs and human disease models
+  - Ontology and controlled-vocabulary search
+  - FlyAtlas 2 and modENCODE RNA-seq profiles
+  - Genomic intervals, tracks, and coordinate conversion
+  - Hosted NCBI BLAST+ sequence search
+  - In-process local capability discovery
+
+operatingSystem:
+  - Cross-platform
+
+programmingLanguage:
+  - Rust
