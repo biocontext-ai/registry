@@ -1,0 +1,57 @@
+"@context": https://schema.org
+"@type": SoftwareApplication
+"@id": https://github.com/IskakovDamir/nci60-mcp
+
+additionalType:
+  - https://schema.org/SoftwareSourceCode
+
+identifier: IskakovDamir/nci60-mcp
+
+name: NCI-60 CellMiner MCP
+
+description: >
+  Gives AI agents the processed NCI-60 data of NCI's CellMiner: compound activity z-scores across the 60 cancer cell lines, six molecular data sets (transcript microarrays, RNA-seq, exome variants, copy number, methylation and SWATH protein), drug-gene correlations across the panel and NCI-ALMANAC combination scores. It downloads CellMiner's files on the user's machine and never redistributes them. Correlations with transcript, RNA-seq and exome variant data match CellMiner's own Pattern comparison within 0.005 for every gene compared against three compounds.
+
+codeRepository: https://github.com/IskakovDamir/nci60-mcp
+
+softwareHelp:
+  "@type": CreativeWork
+  url: https://github.com/IskakovDamir/nci60-mcp#readme
+  name: Documentation
+
+maintainer:
+  - "@type": Person
+    name: Damir Iskakov
+    identifier: IskakovDamir
+    url: https://github.com/IskakovDamir
+
+license: https://spdx.org/licenses/MIT.html
+
+applicationCategory: HealthApplication
+
+datePublished: "2026-12-22"
+
+keywords:
+  - "NCI-60"
+  - "CellMiner"
+  - "drug response"
+  - "pharmacogenomics"
+  - "cancer cell lines"
+  - "NCI-ALMANAC"
+  - "drug combinations"
+
+operatingSystem:
+  - Cross-platform
+
+programmingLanguage:
+  - Python
+
+featureList:
+  - search_compounds
+  - get_drug_activity
+  - get_molecular_profile
+  - correlate_drug_gene
+  - top_correlates
+  - get_almanac_combination
+  - list_cell_lines
+  - dataset_status
