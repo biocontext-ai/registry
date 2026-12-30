@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "w3c-cg/sstim": {
+      "url": "https://sstim-mcp.netlify.app/mcp"
+    }
+  }
+}

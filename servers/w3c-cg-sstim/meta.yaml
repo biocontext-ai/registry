@@ -1,0 +1,67 @@
+"@context": https://schema.org
+"@type": SoftwareApplication
+"@id": https://github.com/w3c-cg/sstim
+
+additionalType:
+  - https://schema.org/SoftwareSourceCode
+
+identifier: w3c-cg/sstim
+
+name: SSTIM Reference
+
+description: >
+  Look up terms for sensory stimulation and neuromodulation in SSTIM, an open
+  ontology developed in a W3C Community Group. Covers techniques such as
+  auditory steady-state stimulation, visual flicker (SSVEP), vibrotactile
+  stimulation, TMS, tDCS, tACS and electroconvulsive therapy, with the
+  parameters, study designs and neural responses used to report them. Each
+  term comes with its definition, mappings to other vocabularies, source file
+  and release, so a methods section or dataset can cite the exact version.
+  Also searches a public directory of laboratories, companies, products and
+  open tools in the field. Read-only, no account or API key.
+
+codeRepository: https://github.com/w3c-cg/sstim
+
+url: https://sstim-mcp.netlify.app/mcp
+
+softwareHelp:
+  "@type": CreativeWork
+  url: https://w3c-cg.github.io/sstim/manual/mcp/
+  name: SSTIM MCP guide
+
+maintainer:
+  - "@type": Person
+    name: Renato Fabbri
+    identifier: ttm
+    url: https://github.com/ttm
+
+license: https://spdx.org/licenses/Apache-2.0.html
+
+applicationCategory: ReferenceApplication
+
+keywords:
+  - sensory stimulation
+  - neuromodulation
+  - neuroscience
+  - ontology
+  - terminology
+  - SSVEP
+  - auditory steady-state
+  - psychophysics
+  - stimulus metadata
+  - reproducibility
+
+datePublished: "2026-12-30"
+
+operatingSystem:
+  - Cross-platform
+
+programmingLanguage:
+  - JavaScript
+
+featureList:
+  - Term search by label, identifier or definition
+  - Term records with definitions, mappings and sources
+  - Release list for citing an exact version
+  - Directory of laboratories, products and open tools
+  - Links for suggesting a correction or missing term
