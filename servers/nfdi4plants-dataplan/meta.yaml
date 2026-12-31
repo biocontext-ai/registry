@@ -1,0 +1,74 @@
+"@context": https://schema.org
+"@type": SoftwareApplication
+"@id": https://github.com/nfdi4plants/dataplan
+
+additionalType:
+  - https://schema.org/SoftwareSourceCode
+  - https://schema.org/ScholarlyArticle
+
+identifier: nfdi4plants/dataplan
+
+name: DataPLAN MCP Server (NFDI4Plants)
+
+description: >
+  Stateless Streamable HTTP Model Context Protocol (MCP) server for NFDI4Plants DataPLAN and
+  DataPLANT Annotated Research Contexts (ARCs) in plant and life sciences. Provides 17 read-only
+  tools, 2 agent skills, 5 resources, and 6 prompts for FAIR Data Management Plan (DMP) authoring
+  (12 funder templates including Horizon Europe, DFG, BMBF, NSF, BBSRC, and RDMO XML), RDA maDMP
+  1.2 schema validation and conversion, ARC Input-to-Output workflow linking for ARCtrl/Swate,
+  zero-hallucination ISA ontology & case-sensitive SI unit verification via SwateDB and EBI OLS4,
+  28-fix ISA-JSON enrichment, 3-layer FAIR maturity & Invenio readiness evaluation, and PLANTdataHUB
+  ARC-vs-DMP minimal-information auditing (MIAPPE, MinSEQe, MIAPE, MIAME, MMIAMET, MIxS, REMBI).
+  Free, open academic access with no API key required.
+
+codeRepository: https://github.com/nfdi4plants/dataplan
+
+url: https://mcp.dataplan.top/mcp
+
+softwareHelp:
+  "@type": CreativeWork
+  url: https://mcp.dataplan.top/
+  name: DataPLAN MCP Server Documentation
+
+maintainer:
+  - "@type": Organization
+    name: NFDI4Plants (DataPLANT)
+    identifier: nfdi4plants
+    url: https://github.com/nfdi4plants
+  - "@type": Person
+    name: Xiao-Ran Zhou
+    identifier: xiaoranzhou
+    url: https://github.com/xiaoranzhou
+
+license: https://spdx.org/licenses/GPL-3.0-or-later.html
+
+applicationCategory: ReferenceApplication
+
+keywords:
+  - FAIR Data
+  - Data Management Plan
+  - maDMP
+  - ARC
+  - ISA-Tab
+  - Plant Sciences
+  - Ontologies
+  - MIAPPE
+  - NFDI4Plants
+  - Swate
+
+datePublished: "2026-12-08"
+
+operatingSystem:
+  - Cross-platform
+
+programmingLanguage:
+  - Rust
+
+featureList:
+  - Draft, render, and audit FAIR Data Management Plans across 12 funder templates (Markdown, HTML, Word, RDMO XML)
+  - Validate and convert machine-actionable RDA maDMP 1.2 JSON
+  - Link and validate ARC Input-to-Process-to-Output workflows for ARCtrl and Swate
+  - Verify and ground ISA ontology terms and case-sensitive SI units against SwateDB and EBI OLS4
+  - Apply 28 deterministic ISA-JSON structural and semantic enrichment fixes including process chain linking
+  - Evaluate 3-layer ARC FAIR maturity and DataPLANT ARC 2.0 / Invenio publication readiness
+  - Audit PLANTdataHUB ARCs against DMP minimal-information standards (MIAPPE, MinSEQe, MIAPE, MIAME, MMIAMET, MIxS, REMBI)
