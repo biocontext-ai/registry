@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "Insightwithhari/rbai-scholar-mcp": {
+      "command": "npx",
+      "args": ["-y", "github:Insightwithhari/rbai-scholar-mcp"],
+      "env": {
+        "RBAI_SCHOLAR_KEY": "your-key-here"
+      }
+    }
+  }
+}
