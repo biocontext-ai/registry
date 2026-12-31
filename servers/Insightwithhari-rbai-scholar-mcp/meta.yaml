@@ -1,0 +1,65 @@
+"@context": https://schema.org
+"@type": SoftwareApplication
+"@id": https://github.com/Insightwithhari/rbai-scholar-mcp
+
+additionalType:
+  - https://schema.org/SoftwareSourceCode
+
+identifier: Insightwithhari/rbai-scholar-mcp
+
+name: RBAi Scholar MCP Server
+
+description: >
+  MCP server for biomedical literature search. Searches more than 24 million biomedical journal
+  abstracts, more than 20 million of them in PubMed, by meaning, by exact terms, or both at once,
+  and looks up papers by PMID or DOI, finds similar papers, and lists a paper's references and
+  citing papers. Runs locally via npx (API key required) or as a hosted remote server (OAuth
+  sign-in or API key). Both use the commercial RBAi Scholar API (free plan: 20 searches a day).
+  The npx package is MIT. The hosted server and the search service are closed source.
+
+codeRepository: https://github.com/Insightwithhari/rbai-scholar-mcp
+
+url: https://scholar.thedreamlabinnovations.com/v1/mcp
+
+softwareHelp:
+  "@type": CreativeWork
+  url: https://github.com/Insightwithhari/rbai-scholar-mcp#readme
+  name: Documentation
+
+maintainer:
+  - "@type": Organization
+    name: The Dream Lab Innovations
+    identifier: Insightwithhari
+    url: https://github.com/Insightwithhari
+
+license: https://spdx.org/licenses/MIT.html
+
+applicationCategory: HealthApplication
+
+keywords:
+  - Biomedical Literature
+  - PubMed
+  - Literature Search
+  - Semantic Search
+  - Hybrid Search
+  - Citation Graph
+  - Reference Checking
+  - MCP
+
+datePublished: "2026-12-31"
+
+operatingSystem:
+  - Cross-platform
+
+programmingLanguage:
+  - JavaScript
+
+featureList:
+  - Search of biomedical journal abstracts by meaning
+  - Keyword and Boolean search for gene symbols, variants and accessions
+  - Hybrid search, a question with a required term in quotes
+  - Lookup of up to 50 papers by PMID or DOI
+  - Similar papers for one paper
+  - References and citing papers, from OpenAlex citation links
+  - Filters for year, PubMed study type, author, journal and open access
+  - RIS and BibTeX export
