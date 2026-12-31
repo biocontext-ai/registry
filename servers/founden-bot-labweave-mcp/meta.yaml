@@ -1,0 +1,63 @@
+"@context": https://schema.org
+"@type": SoftwareApplication
+"@id": https://github.com/founden-bot/labweave-mcp
+
+additionalType:
+  - https://schema.org/SoftwareSourceCode
+
+identifier: founden-bot/labweave-mcp
+
+name: Labweave
+
+description: >-
+  Find a lab to run an experiment. Search contract research labs (CROs) by kind of work and place, with the services,
+  prices, turnaround times and quality standards each prints on its own site; compare the prices core facilities and
+  commercial labs publish in the United States and Europe; find research groups by topic and method; list published
+  computational findings whose authors write that they still need testing in a lab; and prepare a request for quotes
+  that the user checks and sends. Read-only, no account or key.
+
+codeRepository: https://github.com/founden-bot/labweave-mcp
+
+url: https://labweave.co/api/mcp
+
+softwareHelp:
+  "@type": CreativeWork
+  url: https://github.com/founden-bot/labweave-mcp#readme
+  name: Documentation
+
+maintainer:
+  - "@type": Organization
+    name: Labweave
+    identifier: founden-bot
+    url: https://labweave.co
+
+license: https://spdx.org/licenses/MIT.html
+
+applicationCategory: ReferenceApplication
+
+keywords:
+  - contract research
+  - CRO
+  - core facilities
+  - lab prices
+  - experimental validation
+  - wet lab
+  - sequencing
+  - mass spectrometry
+  - collaboration
+  - quotes
+
+datePublished: "2026-12-22"
+
+operatingSystem:
+  - Cross-platform
+
+programmingLanguage:
+  - JavaScript
+
+featureList:
+  - find_commercial_labs
+  - compare_lab_prices
+  - find_research_groups
+  - list_validation_requests
+  - prepare_quote_request
